@@ -30,7 +30,7 @@ _this page will be updated from time to time_
 * Players should have a lot of options in how they want to level up
 
 ## Multiplayer
-* The game is multiplayer so of course the code must be updated to be actually online not a singleplayer game
+* The game is multiplayer so of course the code must be updated to be actually online
 * Players should connect to one main server
 * Players should login with an account to play
 * * For now, i am thinking about using a [gamejolt](https://help.gamejolt.com/dev-game-api) to login into the game
