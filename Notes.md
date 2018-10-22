@@ -18,7 +18,7 @@ _this page will be updated from time to time_
 ![](https://pbs.twimg.com/media/DpxH_pkXUAAglpS.jpg)  
 * The player should start without a house assigned to them
 * * The player will have to go to the sorting hat to give them a house
-* * The sorting house will ask the player what house do they want, 70% of the time the sorting hat will put them in the house they wish to be in, the other 30% will be random chance.
+* * The sorting hat will ask the player what house do they want, 70% of the time the sorting hat will put them in the house they wish to be in, the other 30% will be random chance.
 * `IsMale` and `IsFemale` are important for spells, potions and dialogue between NPCs, they're not just for show
 * Players shouldn't be able to see through walls just like the original game
 * * However, players _might_ have the ability to hear through walls (Sound and chat)
