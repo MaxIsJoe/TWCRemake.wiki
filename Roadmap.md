@@ -37,7 +37,7 @@ Please note that anyone can work on anything on this list whenever they like wit
   * Eat Slugs
   * Waddiwasi
   * Alohamora
-* Improved UI if the existing UI is ugly or has not been improved yet
+* Improved UI if the existing UI is ugly
 * Bank and vault system
 * All shops in Diagon Ally functional
 
