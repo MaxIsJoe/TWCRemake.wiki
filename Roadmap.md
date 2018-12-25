@@ -8,7 +8,6 @@ Please note that anyone can work on anything on this list whenever they like wit
 * Add a time and day and weather system
 * Player Inventory and player stats
 * One shop, Ollivander's (for purchasing a wand)
-* Sorting hat
 * Hogwarts Express 
 
 ## 0.2 Release
