@@ -16,16 +16,12 @@ _this page will be updated from time to time_
 
 ## The Player
 ![](https://pbs.twimg.com/media/DpxH_pkXUAAglpS.jpg)  
-* The player should start without a house assigned to them
-* * The player will have to go to the sorting hat to give them a house
-* * The sorting hat will ask the player what house do they want, 70% of the time the sorting hat will put them in the house they wish to be in, the other 30% will be random chance.
 * `IsMale` and `IsFemale` are important for spells, potions and dialogue between NPCs, they're not just for show
 * Players shouldn't be able to see through walls just like the original game
 * * However, players _might_ have the ability to hear through walls (Sound and chat)
-* Players shouldn't have infinite storage in their inventory
 * Players should respawn at Hogwarts if they got killed just like in the original game and lose a % of their gold
 * Players get stat points when they level up to upgrade their stats
-* Players get spell points when they learn a spell they have already learned in class
+* Players get spell points when they learn a spell they have already learned in class or via other means
 * Spell points are used to learn some spells more quickly or some spells that wouldn't be taught in classes
 * Players should have a lot of options in how they want to level up
 
