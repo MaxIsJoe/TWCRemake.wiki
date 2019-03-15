@@ -5,7 +5,7 @@ Please note that anyone can work on anything on this list whenever they like wit
 ## 0.1 Release
 * All important areas added (Hogwarts, Diagon Ally, etc)
 * Add multiplayer and chat system
-* Add a time and day and weather system
+* ~~Add a Day, Night and weather system~~ (Moved to the 0.2 Release)
 * Player Inventory and player stats
 * One shop, Ollivander's (for purchasing a wand)
 * Hogwarts Express 
@@ -24,6 +24,7 @@ Please note that anyone can work on anything on this list whenever they like wit
   * Rats
   * Snakes
   * Wolfs
+* Add a Day, Night and weather system
 
 ## 0.3 Release
 * Classes
