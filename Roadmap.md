@@ -44,7 +44,7 @@ Please note that anyone can work on anything on this list whenever they like wit
 
 ## 0.4 Release
 * All original quests and their areas, enemies and items implemented
-* Duel Arena and System
+* Duel Arena with the original systems implemented.
 * Player Karma
 * Azkaban Prison
 * House cup
