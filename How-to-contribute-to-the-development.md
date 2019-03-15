@@ -1,5 +1,5 @@
 ## Before getting started
-* We use the Godot 3.1 alpha so make sure to download that
+* As of Match 15th of 2019, we now use the stable release of Godot 3.1
 * Be familiar with the original TWC so you don't work on something for hours and later then find out that it won't fit the game or check the Notes page
 
 ## Rules
@@ -13,4 +13,4 @@
 # Links
 The Original TWC : https://github.com/DuncanFairley/TWC
 
-Godot 3.1 alpha : https://downloads.tuxfamily.org/godotengine/3.1/alpha1/
+Godot 3.1 : https://godotengine.org/
