@@ -5,7 +5,8 @@ This roadmap illustrates the goals for the future of the remake and what's plann
 ## 0.1.0 Release
 * All important areas added (Hogwarts, Diagon Ally, etc)
 * Add multiplayer and chat system
-* Add a Day, Night and weather system
+* FOV system
+* Add a Day, Night and weather system 
 * Player Inventory and player stats
 * Shops
   * Olivander's wand shop
@@ -43,10 +44,9 @@ This roadmap illustrates the goals for the future of the remake and what's plann
   * Wolfs
 
 ## 0.3.0 Release
-* Improved UI if the existing UI is ugly
 * Bank and vault system
 * All original quests and their areas, enemies and items implemented
-* Duel Arena with the original systems implemented.
+* Duel Arenas with the original systems implemented
 * All shops functional and items implemented 
 
 ## 0.4.0 Release
