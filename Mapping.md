@@ -67,3 +67,13 @@ In order for DNN to actually have an effect on the player and the world correctl
 Another thing that's there to mention, some of DNN's properties are exposed for mappers to use, the properties names are pretty much self explanatory but remember that saving a DNN Scene inside of a map causes it to be saved locally inside that map only, if you want your changes to be shared across all maps and nodes you need to open the DNN's scene file and modify it there.
 
 ![](https://i.imgur.com/NO1hK5A.png)
+
+# Using : Doors
+
+![Door.tscn](https://i.imgur.com/HY2cTuE.png)
+
+Doors need to be placed correctly on the map's grids so players don't see through the one pixel off hole that bleeds into what's behind the door.
+
+`Is Locked` is the only exposed property at the moment mappers can mess around with, when this is ticked that door can no longer be opened by the player.
+
+To create more doors, mappers will have to create an instance of "Door.tscn" and change the door's sprites. Make sure to set the new door's animated sprites as "Unique" so the changes don't get sent to the main door scene.
