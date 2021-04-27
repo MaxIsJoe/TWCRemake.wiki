@@ -60,13 +60,9 @@ Place the DNN Scene inside a YSort node and now you can start modifying it's sca
 
 ![YSort note housing DNN scenes](https://i.imgur.com/BtMUaqd.png)
 
-### Using DayAndNight scenes correctly
+### Lighting
 
-In order for DNN to actually have an effect on the player and the world correctly the mapper needs to adjust the node's index level via a YSort node, this requires some fiddling with the rest of the map's index levels as well but to keep everything the same across all maps the YSort node for DNN scenes always must be -4.
-
-Another thing that's there to mention, some of DNN's properties are exposed for mappers to use, the properties names are pretty much self explanatory but remember that saving a DNN Scene inside of a map causes it to be saved locally inside that map only, if you want your changes to be shared across all maps and nodes you need to open the DNN's scene file and modify it there.
-
-![](https://i.imgur.com/NO1hK5A.png)
+All interiors need a single large light so people can see at night inside of them.
 
 # Using : Doors
 
