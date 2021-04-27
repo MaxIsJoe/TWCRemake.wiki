@@ -47,20 +47,7 @@ There are some general names that will be re-used for all maps, these names help
 
 ***
 
-# Using : Day and Night Scenes
-When creating outside areas mappers will need to add in a scene called "DayAndNight" or "DNN" so outside areas can be effected by the day and night cycle.
-
-### Adding DayAndNight to our scene
-
-Just simply click on the "instance a scene file" (Chainlink icon) button that's next to the "Add Node" button (Plus Icon) then search for "DayAndNight"
-
-![The scene is saved inside /World/ as of October 30th, 2020](https://i.imgur.com/Dl2IBCe.png)
-
-Place the DNN Scene inside a YSort node and now you can start modifying it's scale and properties.
-
-![YSort note housing DNN scenes](https://i.imgur.com/BtMUaqd.png)
-
-### Lighting
+# Lighting
 
 All interiors need a single large light so people can see at night inside of them.
 
